@@ -11,7 +11,6 @@ Android Root / GKI 内核构建爱好者，日常折腾 KernelSU、BakaSU、SUSF
 ## 我的仓库
 
 - [Android-Root-Notes](https://github.com/shine55155/Android-Root-Notes) — 安卓 Root 隐藏折腾笔记：BakaSU / SUSFS / Scene / Duck Detector 配置与排障记录
-- [Clash-MIX](https://github.com/shine55155/Clash-MIX) — Clash 透明代理（Tun）模块
 
 ## 常用工具
 
